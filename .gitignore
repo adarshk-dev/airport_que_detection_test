@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+output/
+test_images/
+cmds.txt
+.DS_Store
